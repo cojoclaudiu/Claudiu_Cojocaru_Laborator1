@@ -94,3 +94,4 @@
 /Users/claudiu/Development/medii_de_programare_si_dezvoltare/Claudiu_Cojocaru_Laborator1/obj/Debug/net9.0/Claudiu_Cojocaru_Laborator1.pdb
 /Users/claudiu/Development/medii_de_programare_si_dezvoltare/Claudiu_Cojocaru_Laborator1/obj/Debug/net9.0/Claudiu_Cojocaru_Laborator1.genruntimeconfig.cache
 /Users/claudiu/Development/medii_de_programare_si_dezvoltare/Claudiu_Cojocaru_Laborator1/obj/Debug/net9.0/ref/Claudiu_Cojocaru_Laborator1.dll
+/Users/claudiu/Development/medii_de_programare_si_dezvoltare/Claudiu_Cojocaru_Laborator1/obj/Debug/net9.0/Claudiu_Cojocaru_Laborator1.sourcelink.json
